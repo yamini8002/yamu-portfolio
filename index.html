@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>R. Yamini — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="logo">R<span class="dot">.</span>Y</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certs">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="home">
+
+  <div class="graph-field" id="graphField" aria-hidden="true">
+    <div class="graph-3d" id="graph3d">
+      <div class="node n1"></div>
+      <div class="node n2"></div>
+      <div class="node n3"></div>
+      <div class="node n4"></div>
+      <div class="node n5"></div>
+      <div class="node n6"></div>
+      <svg class="edges" viewBox="0 0 500 500">
+        <line x1="250" y1="60"  x2="90"  y2="200" />
+        <line x1="250" y1="60"  x2="410" y2="200" />
+        <line x1="90"  y1="200" x2="180" y2="380" />
+        <line x1="410" y1="200" x2="320" y2="380" />
+        <line x1="180" y1="380" x2="320" y2="380" />
+        <line x1="250" y1="60"  x2="250" y2="260" />
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-text reveal">
+      <p class="eyebrow">// B.E. COMPUTER SCIENCE ENGINEERING — 2ND YEAR</p>
+      <h1 class="hero-title">R. Yamini</h1>
+      <p class="hero-role">
+        <span class="mono">&gt;</span> <span id="typedRole"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc">
+        Building small, useful things in Python and Java while I learn how the
+        bigger systems work — one data structure at a time.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-card-wrap reveal">
+      <div class="tilt-card" id="idCard">
+        <div class="editor-chrome">
+          <span class="dotr red"></span><span class="dotr yellow"></span><span class="dotr green"></span>
+          <span class="file-name">profile.py</span>
+        </div>
+        <div class="avatar-frame">
+          <div class="avatar-placeholder">RY</div>
+        </div>
+        <div class="code-block">
+<pre><span class="kw">class</span> <span class="cls">Student</span>:
+    <span class="fn">def</span> <span class="fn">__init__</span>(self):
+        self.name  = <span class="str">"R. Yamini"</span>
+        self.role  = <span class="str">"CSE Undergrad"</span>
+        self.based = <span class="str">"Coimbatore, TN"</span>
+        self.stack = [<span class="str">"Python"</span>, <span class="str">"Java"</span>]
+        self.goal  = <span class="str">"keep building"</span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <p class="section-eyebrow reveal">// about</p>
+  <h2 class="section-title reveal">A little context on the code below</h2>
+
+  <div class="about-grid">
+    <p class="about-text reveal">
+      I'm a Computer Science Engineering student, currently in my second year,
+      with a strong foundation in Java, Python, problem-solving and data
+      structures. I'm eager to apply what I've learned in the classroom to
+      real problems, pick up new technologies quickly, and contribute
+      meaningfully wherever I work next. Most of my learning so far has
+      happened by building small projects and chasing bugs until they make
+      sense.
+    </p>
+
+    <div class="stat-grid reveal">
+      <div class="stat-card">
+        <span class="stat-num">2nd</span>
+        <span class="stat-label">Year, B.E. CSE</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Projects Shipped</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">82%</span>
+        <span class="stat-label">NPTEL IoT Score</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">9</span>
+        <span class="stat-label">Core Skills</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section section-alt" id="skills">
+  <p class="section-eyebrow reveal">// skills</p>
+  <h2 class="section-title reveal">What I build with</h2>
+
+  <div class="skills-columns">
+    <div class="skill-col reveal">
+      <h3 class="skill-col-title">Languages</h3>
+      <div class="chip-field">
+        <span class="chip float-1">Python</span>
+        <span class="chip float-2">Java</span>
+      </div>
+    </div>
+    <div class="skill-col reveal">
+      <h3 class="skill-col-title">Concepts</h3>
+      <div class="chip-field">
+        <span class="chip float-2">Data Structures</span>
+        <span class="chip float-1">OOP</span>
+        <span class="chip float-3">Problem-solving</span>
+      </div>
+    </div>
+    <div class="skill-col reveal">
+      <h3 class="skill-col-title">Working Style</h3>
+      <div class="chip-field">
+        <span class="chip float-3">Communication</span>
+        <span class="chip float-1">Quick Learner</span>
+        <span class="chip float-2">Leadership</span>
+        <span class="chip float-3">Critical Thinking</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <p class="section-eyebrow reveal">// projects</p>
+  <h2 class="section-title reveal">Things I've shipped so far</h2>
+
+  <div class="project-grid">
+
+    <article class="project-card reveal" data-tilt>
+      <div class="project-card-inner">
+        <div class="project-top">
+          <span class="project-index">01</span>
+          <span class="project-tag">Python · File Handling</span>
+        </div>
+        <h3 class="project-title">Expense Tracker</h3>
+        <p class="project-desc">
+          A Python-based expense tracker that records daily income and
+          expenses, calculates running balances and stores every transaction
+          to a file for later review.
+        </p>
+        <ul class="project-points">
+          <li>Reads and writes transaction data to disk</li>
+          <li>Auto-calculates balance after each entry</li>
+          <li>Simple CLI workflow, no external dependencies</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project-card reveal" data-tilt>
+      <div class="project-card-inner">
+        <div class="project-top">
+          <span class="project-index">02</span>
+          <span class="project-tag">Python · API Integration</span>
+        </div>
+        <h3 class="project-title">Recipe Finder</h3>
+        <p class="project-desc">
+          A Python application that searches recipes by ingredient or name
+          and pulls back full recipe details through a live API integration.
+        </p>
+        <ul class="project-points">
+          <li>Search by ingredient or dish name</li>
+          <li>Fetches structured recipe data from an external API</li>
+          <li>Clean, readable output for each result</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS / ACHIEVEMENTS ================= -->
+<section class="section section-alt" id="certs">
+  <p class="section-eyebrow reveal">// certifications &amp; achievements</p>
+  <h2 class="section-title reveal">Proof of the reps</h2>
+
+  <div class="term-grid">
+    <div class="terminal reveal">
+      <div class="editor-chrome">
+        <span class="dotr red"></span><span class="dotr yellow"></span><span class="dotr green"></span>
+        <span class="file-name">certifications.log</span>
+      </div>
+      <ul class="term-list">
+        <li><span class="prompt">$</span> NPTEL — Internet of Things <span class="pill">82%</span></li>
+      </ul>
+    </div>
+
+    <div class="terminal reveal">
+      <div class="editor-chrome">
+        <span class="dotr red"></span><span class="dotr yellow"></span><span class="dotr green"></span>
+        <span class="file-name">achievements.log</span>
+      </div>
+      <ul class="term-list">
+        <li><span class="prompt">$</span> Participated in technical coding contests and college events</li>
+        <li><span class="prompt">$</span> Presented a technical paper</li>
+        <li><span class="prompt">$</span> Secured 82% in the NPTEL IoT certification course</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<footer class="section contact" id="contact">
+  <p class="section-eyebrow reveal">// contact</p>
+  <h2 class="section-title reveal">Let's build something</h2>
+  <p class="contact-sub reveal">
+    Open to internships, projects and anyone who wants to talk data structures.
+  </p>
+
+  <div class="contact-grid reveal">
+    <a class="contact-item" href="mailto:yaminirajeshkannan8@gmail.com">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">yaminirajeshkannan8@gmail.com</span>
+    </a>
+    <a class="contact-item" href="tel:+916369326935">
+      <span class="contact-label">Phone</span>
+      <span class="contact-value">+91 63693 26935</span>
+    </a>
+    <a class="contact-item" href="https://www.linkedin.com/in/yamini-rajesh-023b43368" target="_blank" rel="noopener">
+      <span class="contact-label">LinkedIn</span>
+      <span class="contact-value">/in/yamini-rajesh</span>
+    </a>
+    <div class="contact-item">
+      <span class="contact-label">Location</span>
+      <span class="contact-value">Coimbatore, Tamil Nadu</span>
+    </div>
+  </div>
+
+  <p class="footer-note">Designed &amp; built by R. Yamini · <span id="year"></span></p>
+</footer>
+
+<script>
+  // ---------- Mobile nav toggle ----------
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.querySelector('.nav-links');
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+    });
+  });
+
+  // ---------- Navbar shrink on scroll ----------
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // ---------- Typed role text ----------
+  const roles = ["Python Developer", "Problem Solver", "CS Undergrad", "Curious Builder"];
+  const typedEl = document.getElementById('typedRole');
+  let ri = 0, ci = 0, deleting = false;
+
+  function typeLoop() {
+    const current = roles[ri];
+    if (!deleting) {
+      ci++;
+      typedEl.textContent = current.slice(0, ci);
+      if (ci === current.length) {
+        deleting = true;
+        setTimeout(typeLoop, 1400);
+        return;
+      }
+    } else {
+      ci--;
+      typedEl.textContent = current.slice(0, ci);
+      if (ci === 0) {
+        deleting = false;
+        ri = (ri + 1) % roles.length;
+      }
+    }
+    setTimeout(typeLoop, deleting ? 40 : 80);
+  }
+  typeLoop();
+
+  // ---------- 3D tilt: hero ID card ----------
+  function attachTilt(el, strength = 14) {
+    el.addEventListener('mousemove', (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = `rotateY(${x * strength}deg) rotateX(${-y * strength}deg)`;
+    });
+    el.addEventListener('mouseleave', () => {
+      el.style.transform = 'rotateY(0deg) rotateX(0deg)';
+    });
+  }
+  attachTilt(document.getElementById('idCard'), 12);
+  document.querySelectorAll('.project-card').forEach(card => attachTilt(card, 8));
+
+  // ---------- 3D graph parallax follows cursor ----------
+  const graph3d = document.getElementById('graph3d');
+  window.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 20;
+    const y = (e.clientY / window.innerHeight - 0.5) * 20;
+    graph3d.style.transform = `rotateY(${x}deg) rotateX(${-y}deg)`;
+  });
+
+  // ---------- Scroll reveal ----------
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
